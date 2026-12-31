@@ -1,0 +1,46 @@
+﻿ID Transaksi,Tanggal,Produk,Kategori,Cabang,Quantity,Harga Satuan,Diskon,Mata Uang,Catatan Mentah
+DEMO-001,20/12/2025,  Kopi Susu  ,Minuman,Outlet Selatan,1,"18,000.00",1.000,IDR,Synthetic fixture
+DEMO-002,2025-12-22,Roti Bakar,Makanan,Outlet Utara,2,Rp 24.000,,idr,Synthetic fixture
+DEMO-003,24/12/2025,Teh Lemon,Minuman,Outlet Utara,3,"12,000.00",,idr,Synthetic fixture
+DEMO-004,2025-12-26,  Nasi Contoh  ,Makanan,Outlet Selatan,4,Rp 28.000,,idr,Synthetic fixture
+DEMO-005,28/12/2025,Kue Mini,Makanan,Outlet Utara,5,"9,000.00",,IDR,Synthetic fixture
+DEMO-006,2025-12-30,Kopi Susu,Minuman,Outlet Utara,1,Rp 18.000,,idr,Synthetic fixture
+DEMO-007,01/01/2026,  Roti Bakar  ,Makanan,Outlet Selatan,2,"24,000.00",,idr,Synthetic fixture
+DEMO-008,2026-01-03,Teh Lemon,Minuman,Outlet Utara,3,Rp 12.000,1.000,idr,Synthetic fixture
+DEMO-009,05/01/2026,Nasi Contoh,Makanan,Outlet Utara,4,"28,000.00",,IDR,Synthetic fixture
+DEMO-010,2026-01-07,  Kue Mini  ,Makanan,Outlet Selatan,5,Rp 9.000,,idr,Synthetic fixture
+DEMO-011,09/01/2026,Kopi Susu,Minuman,Outlet Utara,1,"18,000.00",,idr,Synthetic fixture
+DEMO-012,2026-01-11,Roti Bakar,Makanan,Outlet Utara,2,Rp 24.000,,idr,Synthetic fixture
+DEMO-013,13/01/2026,  Teh Lemon  ,Minuman,Outlet Selatan,3,"12,000.00",,IDR,Synthetic fixture
+DEMO-014,2026-01-15,Nasi Contoh,Makanan,Outlet Utara,4,Rp 28.000,,idr,Synthetic fixture
+DEMO-015,17/01/2026,Kue Mini,Makanan,Outlet Utara,5,"9,000.00",1.000,idr,Synthetic fixture
+DEMO-016,2026-01-19,  Kopi Susu  ,Minuman,Outlet Selatan,1,Rp 18.000,,idr,Synthetic fixture
+DEMO-017,21/01/2026,Roti Bakar,Makanan,Outlet Utara,2,"24,000.00",,IDR,Synthetic fixture
+DEMO-018,2026-01-23,Teh Lemon,Minuman,Outlet Utara,3,Rp 12.000,,idr,Synthetic fixture
+DEMO-019,25/01/2026,  Nasi Contoh  ,Makanan,Outlet Selatan,4,"28,000.00",,idr,Synthetic fixture
+DEMO-020,2026-01-27,Kue Mini,Makanan,Outlet Utara,5,Rp 9.000,,idr,Synthetic fixture
+DEMO-021,29/01/2026,Kopi Susu,Minuman,Outlet Utara,1,"18,000.00",,IDR,Synthetic fixture
+DEMO-022,2026-01-31,  Roti Bakar  ,Makanan,Outlet Selatan,2,Rp 24.000,1.000,idr,Synthetic fixture
+DEMO-023,02/02/2026,Teh Lemon,Minuman,Outlet Utara,3,"12,000.00",,idr,Synthetic fixture
+DEMO-024,2026-02-04,Nasi Contoh,Makanan,Outlet Utara,4,Rp 28.000,,idr,Synthetic fixture
+DEMO-025,06/02/2026,  Kue Mini  ,Makanan,Outlet Selatan,5,"9,000.00",,IDR,Synthetic fixture
+DEMO-026,2026-02-08,Kopi Susu,Minuman,Outlet Utara,1,Rp 18.000,,idr,Synthetic fixture
+DEMO-027,10/02/2026,Roti Bakar,Makanan,Outlet Utara,2,"24,000.00",,idr,Synthetic fixture
+DEMO-028,2026-02-12,  Teh Lemon  ,Minuman,Outlet Selatan,3,Rp 12.000,,idr,Synthetic fixture
+DEMO-029,14/02/2026,Nasi Contoh,Makanan,Outlet Utara,4,"28,000.00",1.000,IDR,Synthetic fixture
+DEMO-030,2026-02-16,Kue Mini,Makanan,Outlet Utara,5,Rp 9.000,,idr,Synthetic fixture
+DEMO-031,18/02/2026,  Kopi Susu  ,Minuman,Outlet Selatan,1,"18,000.00",,idr,Synthetic fixture
+DEMO-032,2026-02-20,Roti Bakar,Makanan,Outlet Utara,2,Rp 24.000,,idr,Synthetic fixture
+DEMO-033,22/02/2026,Teh Lemon,Minuman,Outlet Utara,3,"12,000.00",,IDR,Synthetic fixture
+DEMO-034,2026-02-24,  Nasi Contoh  ,Makanan,Outlet Selatan,4,Rp 28.000,,idr,Synthetic fixture
+DEMO-035,26/02/2026,Kue Mini,Makanan,Outlet Utara,5,"9,000.00",,idr,Synthetic fixture
+DEMO-036,2026-02-28,Kopi Susu,Minuman,Outlet Utara,1,Rp 18.000,1.000,idr,Synthetic fixture
+DEMO-DUP,05/01/2026,Kopi Susu,Minuman,Outlet Utara,2,18.000,0,IDR,Synthetic fixture
+demo-dup,06/01/2026,Kopi Susu,Minuman,Outlet Selatan,1,18.000,0,IDR,Synthetic fixture
+DEMO-BAD-DATE,31/02/2026,Roti Bakar,Makanan,Outlet Utara,2,24000,0,IDR,Synthetic fixture
+DEMO-BAD-PRICE,07/01/2026,Teh Lemon,Minuman,Outlet Utara,1,12.50,0,IDR,Synthetic fixture
+DEMO-BAD-CURRENCY,08/01/2026,Kue Mini,Makanan,Outlet Utara,3,9000,0,USD,Synthetic fixture
+DEMO-BAD-DISCOUNT,09/01/2026,Nasi Contoh,Makanan,Outlet Utara,1,28000,35000,IDR,Synthetic fixture
+DEMO-BAD-QTY,10/01/2026,Kopi Susu,Minuman,Outlet Utara,0,18000,0,IDR,Synthetic fixture
+DEMO-SHORT,11/01/2026,Kue Mini
+,,,,,,,,,Synthetic fixture

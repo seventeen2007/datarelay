@@ -1,0 +1,227 @@
+{
+  "source": "synthetic_sales.csv",
+  "sheet": null,
+  "date_order": "dmy",
+  "source_records": 45,
+  "accepted_records": 36,
+  "review_records": 9,
+  "period_start": "2025-12-20",
+  "period_end": "2026-02-28",
+  "totals": {
+    "records": 36,
+    "units": 106,
+    "gross": 1831000,
+    "discount": 6000,
+    "net": 1825000
+  },
+  "groups": {
+    "weekly": [
+      {
+        "key": "2025-12-15",
+        "records": 1,
+        "units": 1,
+        "gross": 18000,
+        "discount": 1000,
+        "net": 17000
+      },
+      {
+        "key": "2025-12-22",
+        "records": 4,
+        "units": 14,
+        "gross": 241000,
+        "discount": 0,
+        "net": 241000
+      },
+      {
+        "key": "2025-12-29",
+        "records": 3,
+        "units": 6,
+        "gross": 102000,
+        "discount": 1000,
+        "net": 101000
+      },
+      {
+        "key": "2026-01-05",
+        "records": 4,
+        "units": 12,
+        "gross": 223000,
+        "discount": 0,
+        "net": 223000
+      },
+      {
+        "key": "2026-01-12",
+        "records": 3,
+        "units": 12,
+        "gross": 193000,
+        "discount": 1000,
+        "net": 192000
+      },
+      {
+        "key": "2026-01-19",
+        "records": 4,
+        "units": 10,
+        "gross": 214000,
+        "discount": 0,
+        "net": 214000
+      },
+      {
+        "key": "2026-01-26",
+        "records": 3,
+        "units": 8,
+        "gross": 111000,
+        "discount": 1000,
+        "net": 110000
+      },
+      {
+        "key": "2026-02-02",
+        "records": 4,
+        "units": 13,
+        "gross": 211000,
+        "discount": 0,
+        "net": 211000
+      },
+      {
+        "key": "2026-02-09",
+        "records": 3,
+        "units": 9,
+        "gross": 196000,
+        "discount": 1000,
+        "net": 195000
+      },
+      {
+        "key": "2026-02-16",
+        "records": 4,
+        "units": 11,
+        "gross": 147000,
+        "discount": 0,
+        "net": 147000
+      },
+      {
+        "key": "2026-02-23",
+        "records": 3,
+        "units": 10,
+        "gross": 175000,
+        "discount": 1000,
+        "net": 174000
+      }
+    ],
+    "monthly": [
+      {
+        "key": "2025-12",
+        "records": 6,
+        "units": 16,
+        "gross": 277000,
+        "discount": 1000,
+        "net": 276000
+      },
+      {
+        "key": "2026-01",
+        "records": 16,
+        "units": 47,
+        "gross": 825000,
+        "discount": 3000,
+        "net": 822000
+      },
+      {
+        "key": "2026-02",
+        "records": 14,
+        "units": 43,
+        "gross": 729000,
+        "discount": 2000,
+        "net": 727000
+      }
+    ],
+    "products": [
+      {
+        "key": "Nasi Contoh",
+        "records": 7,
+        "units": 28,
+        "gross": 784000,
+        "discount": 1000,
+        "net": 783000
+      },
+      {
+        "key": "Roti Bakar",
+        "records": 7,
+        "units": 14,
+        "gross": 336000,
+        "discount": 1000,
+        "net": 335000
+      },
+      {
+        "key": "Kue Mini",
+        "records": 7,
+        "units": 35,
+        "gross": 315000,
+        "discount": 1000,
+        "net": 314000
+      },
+      {
+        "key": "Teh Lemon",
+        "records": 7,
+        "units": 21,
+        "gross": 252000,
+        "discount": 1000,
+        "net": 251000
+      },
+      {
+        "key": "Kopi Susu",
+        "records": 8,
+        "units": 8,
+        "gross": 144000,
+        "discount": 2000,
+        "net": 142000
+      }
+    ],
+    "categories": [
+      {
+        "key": "Makanan",
+        "records": 21,
+        "units": 77,
+        "gross": 1435000,
+        "discount": 3000,
+        "net": 1432000
+      },
+      {
+        "key": "Minuman",
+        "records": 15,
+        "units": 29,
+        "gross": 396000,
+        "discount": 3000,
+        "net": 393000
+      }
+    ],
+    "branches": [
+      {
+        "key": "Outlet Utara",
+        "records": 24,
+        "units": 71,
+        "gross": 1183000,
+        "discount": 4000,
+        "net": 1179000
+      },
+      {
+        "key": "Outlet Selatan",
+        "records": 12,
+        "units": 35,
+        "gross": 648000,
+        "discount": 2000,
+        "net": 646000
+      }
+    ]
+  },
+  "issues": {
+    "duplicate record_id: all occurrences held for review": 2,
+    "quantity: expected a whole positive quantity": 2,
+    "unit_price: missing amount": 2,
+    "currency: only IDR accepted; no automatic conversion": 1,
+    "discount: exceeds gross sales": 1,
+    "product: missing value": 1,
+    "quantity: quantity outside 1–100000": 1,
+    "record_id: missing value": 1,
+    "row width differs from header": 1,
+    "sale_date: expected YYYY-MM-DD, or the explicitly selected DMY/MDY format": 1,
+    "sale_date: invalid calendar date": 1,
+    "unit_price: use whole IDR with valid grouping (e.g. Rp 12.500 or 12,500.00)": 1
+  }
+}
